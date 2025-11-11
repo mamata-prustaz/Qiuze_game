@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <meta charset ="UTF-8">
+        <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+        <title>🎯Interactive Quiz Game</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="quiz-container">
+            <h1 class="title">🎯Quiz Game</h1>
+            <div id="question-container" class="fade-in">
+                <p id="question" class="question"></p>
+                <div id="options" class="options"></div>
+            </div>
+            <div class="info">
+                <p id="timer">⏳ Time Left: <span id="time">10</span></p>
+                <p id="live-score">🏆 Score: 0</p>
+                <p id="feedback"></p>
+            </div>
+            <button id="next-btn" class="hidden next-btn">Next Question  ➜</button>
+            <div id="score-container" class="hidden score-box"></div>
+        </div>
+         <!-- <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script> -->
+          <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+   background: linear-gradient(135deg, #7a13e7, #bed1f3);
+   color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh; 
+}
+
+.quiz-container {
+    background: rgba(12, 12, 12, 0.1);
+    /*  */
+    backdrop-filter: blur(10px);
+    /*  */
+    padding: 40px 30px;
+    border-color: #000;
+    border-radius: 20px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(148, 165, 14, 0.2);
+    /*  */
+    transition: transform 0.3s;
+}
+/*  */
+.quiz-container:hover {
+    transform: scale(1.02);
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.questions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0;
+}
+/*  */
+
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #8febda;
+    color: #000;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #50c7f7;
+    transform: scale(1.05);
+}
+/*  */
+#feedback {
+    font-size: 18px;
+    font-weight: bolld;
+    margin-top: 10px;
+    height: 24px;
+}
+#timer {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #f9e45b;
+}
+
+.next-btn {
+    background: linear-gradient(90deg, #ff7eb3, #ff758c);
+    color: #fff;
+    font-size: 16px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+.next-btn:hover {
+    background: linear-gradient(90deg, #ff9aa2, #ffb3c6);
+}
+.score-box {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    animation: fadeIn 0.5s ease-in;
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+#feedback {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#done-btn {
+    background: linear-gradient(90deg, #32de84, #0cbaba);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: bacground 0.3s, transform 0.2s;
+}
+
+#done-btn:hover {
+    background: linear-gradient(90deg, #00e676, #1de9b6);
+    transform: scale(1.05);
+}
+
